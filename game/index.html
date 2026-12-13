@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARFORGE — Deck of the Fallen Constellation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="starfield" width="1280" height="800"></canvas>
+  <header id="topbar">
+    <div id="logo">✦ STARFORGE <span>Deck of the Fallen Constellation</span></div>
+    <div class="topstat" id="hero-hp-top">❤ 68/80</div>
+    <div class="topstat" id="gold-top">🪙 99 gold</div>
+    <div class="topstat" id="floor-top">Floor 1 · Combat</div>
+    <div class="topstat" id="relics-top" title="Relics">✦ Anvil Heart</div>
+    <button id="potion-btn" title="Drink potion (P)">🧪 Potion ×1</button>
+    <button id="mute-btn" title="Mute (M)">🔊</button>
+  </header>
+  <div id="map-strip" aria-label="Run map progress"></div>
+  <main id="arena">
+    <section id="hero-side">
+      <div id="hero-art"></div>
+      <div class="nameplate">KAEL, STAR-SMITH</div>
+      <div class="hpbar"><div id="hero-hp-fill"></div><span id="hero-hp-text">68 / 80</span></div>
+      <div id="hero-status"></div>
+    </section>
+    <section id="center-col">
+      <div id="banner">Forge your plan. Read the intent. Strike.</div>
+      <div id="floaters"></div>
+      <div id="log"></div>
+    </section>
+    <section id="enemy-side">
+      <div id="intent-bubble">⚔ Attack 12</div>
+      <div id="enemy-art"></div>
+      <div class="nameplate" id="enemy-name">COMET GOLEM</div>
+      <div class="hpbar enemy"><div id="enemy-hp-fill"></div><span id="enemy-hp-text">54 / 72</span></div>
+      <div id="enemy-status"></div>
+    </section>
+  </main>
+  <footer id="hand-row">
+    <div id="energy-orb"><div id="energy-num">⚡ 2/3</div><div id="energy-label">ENERGY</div></div>
+    <div class="pile" id="draw-pile">🂠<b id="draw-count">7</b><span>DECK</span></div>
+    <div id="hand"></div>
+    <div class="pile" id="discard-pile">♻<b id="discard-count">3</b><span>DISCARD</span></div>
+    <button id="end-turn">END<br>TURN ⏎</button>
+  </footer>
+  <div id="overlay" hidden></div>
+  <div id="hint">Click a card or press 1–5 · E = End Turn · P = Potion · M = Mute</div>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
